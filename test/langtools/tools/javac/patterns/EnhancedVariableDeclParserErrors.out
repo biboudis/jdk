@@ -1,0 +1,35 @@
+EnhancedVariableDeclParserErrors.java:17:29: compiler.err.expected3: ',', ')', '['
+EnhancedVariableDeclParserErrors.java:17:30: compiler.err.illegal.start.of.expr
+EnhancedVariableDeclParserErrors.java:17:37: compiler.err.expected: ';'
+EnhancedVariableDeclParserErrors.java:18:31: compiler.err.dot.class.expected
+EnhancedVariableDeclParserErrors.java:18:32: compiler.err.expected: ';'
+EnhancedVariableDeclParserErrors.java:18:39: compiler.err.expected: ';'
+EnhancedVariableDeclParserErrors.java:18:43: compiler.err.not.stmt
+EnhancedVariableDeclParserErrors.java:18:48: compiler.err.expected: ';'
+EnhancedVariableDeclParserErrors.java:23:13: compiler.err.variable.not.allowed
+EnhancedVariableDeclParserErrors.java:25:13: compiler.err.variable.not.allowed
+EnhancedVariableDeclParserErrors.java:30:13: compiler.err.variable.not.allowed
+EnhancedVariableDeclParserErrors.java:35:13: compiler.err.variable.not.allowed
+EnhancedVariableDeclParserErrors.java:40:13: compiler.err.variable.not.allowed
+EnhancedVariableDeclParserErrors.java:45:13: compiler.err.variable.not.allowed
+EnhancedVariableDeclParserErrors.java:51:13: compiler.err.variable.not.allowed
+EnhancedVariableDeclParserErrors.java:55:9: compiler.err.mod.not.allowed.here: final
+EnhancedVariableDeclParserErrors.java:59:9: compiler.err.mod.not.allowed.here: final
+EnhancedVariableDeclParserErrors.java:63:14: compiler.err.mod.not.allowed.here: final
+EnhancedVariableDeclParserErrors.java:67:14: compiler.err.mod.not.allowed.here: final
+EnhancedVariableDeclParserErrors.java:85:26: compiler.err.record.patterns.annotations.not.allowed
+EnhancedVariableDeclParserErrors.java:89:30: compiler.err.record.patterns.annotations.not.allowed
+EnhancedVariableDeclParserErrors.java:93:31: compiler.err.record.patterns.annotations.not.allowed
+EnhancedVariableDeclParserErrors.java:97:35: compiler.err.record.patterns.annotations.not.allowed
+EnhancedVariableDeclParserErrors.java:101:9: compiler.err.illegal.start.of.expr
+EnhancedVariableDeclParserErrors.java:101:16: compiler.err.invalid.meth.decl.ret.type.req
+EnhancedVariableDeclParserErrors.java:101:37: compiler.err.expected2: '{', ';'
+EnhancedVariableDeclParserErrors.java:101:40: compiler.err.not.stmt
+EnhancedVariableDeclParserErrors.java:101:39: compiler.err.expected: '{'
+EnhancedVariableDeclParserErrors.java:102:9: compiler.err.illegal.start.of.expr
+EnhancedVariableDeclParserErrors.java:102:16: compiler.err.invalid.meth.decl.ret.type.req
+EnhancedVariableDeclParserErrors.java:102:37: compiler.err.expected2: '{', ';'
+EnhancedVariableDeclParserErrors.java:102:40: compiler.err.not.stmt
+EnhancedVariableDeclParserErrors.java:102:41: compiler.err.expected: token.identifier
+EnhancedVariableDeclParserErrors.java:104:1: compiler.err.class.method.or.field.expected
+34 errors

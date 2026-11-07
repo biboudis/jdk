@@ -780,6 +780,7 @@ class CompletenessAnalyzer {
                         if (shouldAbort(COLON))  return checkResult;
                         return parseStatement();
                     case VARIABLE:
+                    case ENHANCED_VARIABLE:
                     case IMPORT:
                     case CLASS:
                     case ENUM:

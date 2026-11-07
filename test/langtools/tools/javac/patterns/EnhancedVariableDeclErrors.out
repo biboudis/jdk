@@ -1,0 +1,141 @@
+EnhancedVariableDeclErrors.java:46:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:51:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:56:25: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:61:25: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:65:26: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:69:22: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:82:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:87:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.CharSequence, java.lang.String)
+EnhancedVariableDeclErrors.java:92:21: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.Integer)
+EnhancedVariableDeclErrors.java:101:21: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Number, java.lang.Integer)
+EnhancedVariableDeclErrors.java:106:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:111:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:123:13: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>, EnhancedVariableDeclInferenceErrors.Box<java.lang.String>)
+EnhancedVariableDeclErrors.java:127:13: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>, EnhancedVariableDeclInferenceErrors.Box<java.lang.String>)
+EnhancedVariableDeclErrors.java:131:31: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:135:27: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:143:39: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>, EnhancedVariableDeclInferenceErrors.Box<java.lang.String>)
+EnhancedVariableDeclErrors.java:148:24: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:154:24: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:159:51: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Box<EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>>, EnhancedVariableDeclInferenceErrors.Box<EnhancedVariableDeclInferenceErrors.Box<java.lang.String>>)
+EnhancedVariableDeclErrors.java:164:24: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:177:21: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>, EnhancedVariableDeclInferenceErrors.Box<java.lang.String>)
+EnhancedVariableDeclErrors.java:182:18: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>, EnhancedVariableDeclInferenceErrors.Box<java.lang.String>)
+EnhancedVariableDeclErrors.java:189:28: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:196:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, java.lang.String)
+EnhancedVariableDeclErrors.java:200:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:204:22: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Carrier<java.lang.String>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:208:29: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Carrier<java.lang.Object>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.Object>)
+EnhancedVariableDeclErrors.java:212:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: T, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:216:37: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: compiler.misc.type.captureof: 1, ? extends EnhancedVariableDeclInferenceErrors.Carrier<java.lang.String>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:220:16: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:221:20: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:222:23: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:226:23: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:230:28: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<java.lang.String>)
+EnhancedVariableDeclErrors.java:234:18: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:238:30: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Carrier<java.lang.String>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:242:37: compiler.err.prob.found.req: (compiler.misc.infer.no.conforming.instance.exists: T, EnhancedVariableDeclInferenceErrors.Carrier<T>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:246:25: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Carrier<java.lang.String>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:250:32: compiler.err.prob.found.req: (compiler.misc.infer.no.conforming.instance.exists: T, EnhancedVariableDeclInferenceErrors.Carrier<T>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:254:31: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Box<compiler.misc.type.captureof: 1, ?>, EnhancedVariableDeclInferenceErrors.Point)
+EnhancedVariableDeclErrors.java:258:25: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:262:27: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Carrier<java.lang.String>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:266:25: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: T, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:270:27: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: compiler.misc.type.captureof: 1, ? extends EnhancedVariableDeclInferenceErrors.Carrier<java.lang.String>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:274:27: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Carrier<java.lang.String>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:278:21: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:279:25: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:280:28: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:281:21: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:282:25: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:283:28: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:287:28: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:291:33: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<java.lang.String>)
+EnhancedVariableDeclErrors.java:295:23: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.S, EnhancedVariableDeclInferenceErrors.R<?>)
+EnhancedVariableDeclErrors.java:299:35: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Carrier<java.lang.String>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:303:30: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Carrier<java.lang.String>, EnhancedVariableDeclInferenceErrors.Rec<java.lang.String>)
+EnhancedVariableDeclErrors.java:307:22: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:311:22: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Record, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:315:22: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Marker, EnhancedVariableDeclInferenceErrors.Rec<?>)
+EnhancedVariableDeclErrors.java:319:22: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Several, EnhancedVariableDeclInferenceErrors.One<?>)
+EnhancedVariableDeclErrors.java:323:23: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:327:23: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Record, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:331:23: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Marker, EnhancedVariableDeclInferenceErrors.Rec<?>)
+EnhancedVariableDeclErrors.java:335:23: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInferenceErrors.Several, EnhancedVariableDeclInferenceErrors.One<?>)
+EnhancedVariableDeclErrors.java:339:23: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: compiler.misc.type.captureof: 1, ?, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:343:23: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInferenceErrors.Box<?>)
+EnhancedVariableDeclErrors.java:347:30: compiler.err.instanceof.reifiable.not.safe: EnhancedVariableDeclInferenceErrors.Box, EnhancedVariableDeclInferenceErrors.Box<java.lang.String>
+EnhancedVariableDeclErrors.java:351:35: compiler.err.instanceof.reifiable.not.safe: EnhancedVariableDeclInferenceErrors.Box, EnhancedVariableDeclInferenceErrors.Box<java.lang.String>
+EnhancedVariableDeclErrors.java:355:26: compiler.err.cant.resolve.location: kindname.variable, x, , , (compiler.misc.location: kindname.class, EnhancedVariableDeclInferenceErrors, null)
+EnhancedVariableDeclErrors.java:359:9: compiler.err.cant.resolve.location: kindname.class, Missing, , , (compiler.misc.location: kindname.class, EnhancedVariableDeclInferenceErrors, null)
+EnhancedVariableDeclErrors.java:365:13: compiler.err.cant.infer.local.var.type: , (compiler.misc.local.cant.infer.null)
+EnhancedVariableDeclErrors.java:366:26: compiler.err.null.initializer.in.enhanced.variable.declaration
+EnhancedVariableDeclErrors.java:368:18: compiler.err.null.initializer.in.enhanced.variable.declaration
+EnhancedVariableDeclErrors.java:369:22: compiler.err.null.initializer.in.enhanced.variable.declaration
+EnhancedVariableDeclErrors.java:370:34: compiler.err.null.initializer.in.enhanced.variable.declaration
+EnhancedVariableDeclErrors.java:371:37: compiler.err.null.initializer.in.enhanced.variable.declaration
+EnhancedVariableDeclErrors.java:372:31: compiler.err.null.initializer.in.enhanced.variable.declaration
+EnhancedVariableDeclErrors.java:373:32: compiler.err.null.initializer.in.enhanced.variable.declaration
+EnhancedVariableDeclErrors.java:374:37: compiler.err.null.initializer.in.enhanced.variable.declaration
+EnhancedVariableDeclErrors.java:65:9: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Object
+EnhancedVariableDeclErrors.java:69:9: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Object
+EnhancedVariableDeclErrors.java:73:9: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>
+EnhancedVariableDeclErrors.java:77:9: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>
+EnhancedVariableDeclErrors.java:96:9: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Pair<java.lang.String,java.lang.Object>
+EnhancedVariableDeclErrors.java:115:9: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Box<EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>>
+EnhancedVariableDeclErrors.java:119:9: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Box<EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>>
+EnhancedVariableDeclErrors.java:131:9: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Object
+EnhancedVariableDeclErrors.java:135:9: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Object
+EnhancedVariableDeclErrors.java:139:9: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Box<compiler.misc.type.captureof: 1, ?>
+EnhancedVariableDeclErrors.java:169:14: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Box<EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>>
+EnhancedVariableDeclErrors.java:173:14: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Box<EnhancedVariableDeclInferenceErrors.Box<java.lang.Object>>
+EnhancedVariableDeclErrors.java:307:9: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Object
+EnhancedVariableDeclErrors.java:311:9: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Record
+EnhancedVariableDeclErrors.java:315:9: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Marker
+EnhancedVariableDeclErrors.java:319:9: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Several
+EnhancedVariableDeclErrors.java:323:14: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Object
+EnhancedVariableDeclErrors.java:327:14: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Record
+EnhancedVariableDeclErrors.java:331:14: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Marker
+EnhancedVariableDeclErrors.java:335:14: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInferenceErrors.Several
+EnhancedVariableDeclErrors.java:339:14: compiler.err.record.pattern.not.exhaustive.on.type: compiler.misc.type.captureof: 1, ?
+EnhancedVariableDeclErrors.java:343:14: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Object
+EnhancedVariableDeclErrors.java:383:36: compiler.err.var.might.not.have.been.initialized: source
+EnhancedVariableDeclErrors.java:389:19: compiler.err.var.might.not.have.been.initialized: source
+EnhancedVariableDeclErrors.java:395:19: compiler.err.var.might.not.have.been.initialized: assigned
+EnhancedVariableDeclErrors.java:400:39: compiler.err.var.might.be.assigned.in.loop: assigned
+EnhancedVariableDeclErrors.java:417:36: compiler.err.unreported.exception.need.to.catch.or.throw: java.io.IOException
+EnhancedVariableDeclErrors.java:421:42: compiler.err.unreported.exception.need.to.catch.or.throw: java.io.IOException
+EnhancedVariableDeclErrors.java:405:43: compiler.err.cant.ref.non.effectively.final.var: value, (compiler.misc.lambda)
+EnhancedVariableDeclErrors.java:411:47: compiler.err.cant.ref.non.effectively.final.var: value, (compiler.misc.lambda)
+EnhancedVariableDeclErrors.java:436:35: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInEnhancedForErrors.Point)
+EnhancedVariableDeclErrors.java:442:35: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInEnhancedForErrors.Point)
+EnhancedVariableDeclErrors.java:454:26: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: compiler.misc.type.captureof: 1, ?, EnhancedVariableDeclInEnhancedForErrors.Rec)
+EnhancedVariableDeclErrors.java:474:35: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclInEnhancedForErrors.IPoint, EnhancedVariableDeclInEnhancedForErrors.Point)
+EnhancedVariableDeclErrors.java:479:35: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: compiler.misc.type.captureof: 1, ? extends EnhancedVariableDeclInEnhancedForErrors.IPoint, EnhancedVariableDeclInEnhancedForErrors.Point)
+EnhancedVariableDeclErrors.java:484:27: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclInEnhancedForErrors.Interface)
+EnhancedVariableDeclErrors.java:490:35: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: T, EnhancedVariableDeclInEnhancedForErrors.Point)
+EnhancedVariableDeclErrors.java:436:14: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Object
+EnhancedVariableDeclErrors.java:442:14: compiler.err.record.pattern.not.exhaustive.on.type: java.lang.Object
+EnhancedVariableDeclErrors.java:448:14: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclInEnhancedForErrors.OPoint
+EnhancedVariableDeclErrors.java:454:14: compiler.err.record.pattern.not.exhaustive.on.type: compiler.misc.type.captureof: 1, ?
+EnhancedVariableDeclErrors.java:459:14: compiler.err.record.pattern.not.exhaustive.on.type: compiler.misc.type.captureof: 1, ? extends EnhancedVariableDeclInEnhancedForErrors.OPoint
+EnhancedVariableDeclErrors.java:464:14: compiler.err.record.pattern.not.exhaustive.on.type: T
+EnhancedVariableDeclErrors.java:469:14: compiler.err.record.pattern.not.exhaustive.on.type: T
+EnhancedVariableDeclErrors.java:511:9: compiler.err.annotation.type.not.applicable
+EnhancedVariableDeclErrors.java:515:16: compiler.err.duplicate.annotation.missing.container: EnhancedVariableDeclAnnotationErrors.Local
+EnhancedVariableDeclErrors.java:523:31: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: java.lang.Object, EnhancedVariableDeclStatementErrors.Point)
+EnhancedVariableDeclErrors.java:527:31: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclStatementErrors.OPoint, EnhancedVariableDeclStatementErrors.Point)
+EnhancedVariableDeclErrors.java:543:31: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: EnhancedVariableDeclStatementErrors.IPoint, EnhancedVariableDeclStatementErrors.Point)
+EnhancedVariableDeclErrors.java:550:16: compiler.err.cant.resolve.location: kindname.variable, sx, , , (compiler.misc.location: kindname.class, EnhancedVariableDeclStatementErrors, null)
+EnhancedVariableDeclErrors.java:555:19: compiler.err.already.defined: kindname.variable, sx, kindname.method, shadowing_error(EnhancedVariableDeclStatementErrors.Point)
+EnhancedVariableDeclErrors.java:559:46: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: compiler.misc.type.captureof: 1, ? extends EnhancedVariableDeclStatementErrors.IPoint, EnhancedVariableDeclStatementErrors.Point)
+EnhancedVariableDeclErrors.java:563:31: compiler.err.prob.found.req: (compiler.misc.inconvertible.types: T, EnhancedVariableDeclStatementErrors.Point)
+EnhancedVariableDeclErrors.java:531:9: compiler.err.record.pattern.not.exhaustive.on.type: compiler.misc.type.captureof: 1, ? extends EnhancedVariableDeclStatementErrors.OPoint
+EnhancedVariableDeclErrors.java:535:9: compiler.err.record.pattern.not.exhaustive.on.type: T
+EnhancedVariableDeclErrors.java:539:9: compiler.err.record.pattern.not.exhaustive.on.type: EnhancedVariableDeclStatementErrors.OPoint&EnhancedVariableDeclStatementErrors.Marker
+- compiler.note.unchecked.filename: EnhancedVariableDeclErrors.java
+- compiler.note.unchecked.recompile
+- compiler.note.preview.filename: EnhancedVariableDeclErrors.java, DEFAULT
+- compiler.note.preview.recompile
+136 errors

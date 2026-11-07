@@ -20,34 +20,25 @@
  * or visit www.oracle.com if you need additional information or have any
  * questions.
  */
-/*
- * @test /nodynamiccopyright/
- * @summary Verify disallowed modifiers are rejected on enhanced local variable declarations
- * @enablePreview
- * @compile/fail/ref=EnhancedVariableDeclDisallowedModifiers.out -XDrawDiagnostics EnhancedVariableDeclDisallowedModifiers.java
- */
 
-public class EnhancedVariableDeclDisallowedModifiers {
-    record R(String s) {}
+// key: compiler.misc.feature.enhanced.variable.decls
+// key: compiler.warn.preview.feature.use.plural
+// key: compiler.warn.declared.using.preview
+// key: compiler.warn.preview.feature.use.classfile
+// key: compiler.err.record.pattern.not.exhaustive.on.type
+// options: --enable-preview -source ${jdk.version} -Xlint:preview
 
-    static R staticField;
-    public R publicField;
-    final R finalField = null;
-    @Deprecated R annotationField;
+import java.util.List;
 
-    void finalModifier(R r) {
-        final R(String finalBinding) = r;
+class RecordPatternNotExhaustiveOnType {
+    void statement(Point point) {
+        Point(var x, String y) = point;
     }
 
-    void annotationModifier(R r) {
-        @Deprecated R(String annotationBinding) = r;
+    void enhancedFor(List<Point> points) {
+        for (Point(var x, String y) : points) {
+        }
     }
 
-    void staticModifier(R r) {
-        static R(String staticBinding) = r;
-    }
-
-    void publicModifier(R r) {
-        public R(String publicBinding) = r;
-    }
+    record Point(Integer x, Object y) {}
 }

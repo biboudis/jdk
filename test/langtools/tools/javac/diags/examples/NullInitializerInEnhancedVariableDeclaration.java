@@ -20,8 +20,16 @@
  * or visit www.oracle.com if you need additional information or have any
  * questions.
  */
-sealed interface EnhancedVariableDeclAssignmentNR1SSealedTypeChangesIntf
-        permits EnhancedVariableDeclAssignmentNR1SSealedTypeChanges.A, EnhancedVariableDeclAssignmentNR1SSealedTypeChangesClass {}
 
-final class EnhancedVariableDeclAssignmentNR1SSealedTypeChangesClass
-        implements EnhancedVariableDeclAssignmentNR1SSealedTypeChangesIntf {}
+// key: compiler.err.null.initializer.in.enhanced.variable.declaration
+// key: compiler.note.preview.filename
+// key: compiler.note.preview.recompile
+// options: --enable-preview -source ${jdk.version}
+
+class NullInitializerInEnhancedVariableDeclaration {
+    void test() {
+        Point(var value) = null;
+    }
+
+    record Point(Object value) {}
+}

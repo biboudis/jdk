@@ -21,19 +21,15 @@
  * questions.
  */
 
-// key: compiler.misc.feature.enhanced.variable.decls
-// key: compiler.warn.preview.feature.use.plural
-// key: compiler.warn.declared.using.preview
-// key: compiler.warn.preview.feature.use.classfile
-// key: compiler.err.foreach.not.exhaustive.on.type
-// options: --enable-preview -source ${jdk.version} -Xlint:preview
-import java.util.List;
+// key: compiler.warn.record.pattern.redundant.typeargs
+// key: compiler.note.preview.filename
+// key: compiler.note.preview.recompile
+// options: --enable-preview -source ${jdk.version} -XDfind=recordpattern
 
-class ForeachNotExhaustive {
-    void m(List<Object> points) {
-        for (Point(var x, var y): points) {
-            System.out.println();
-        }
+class RecordPatternRedundantTypeargs {
+    record Box<T>(T value) {}
+
+    void test(Box<String> value) {
+        Box<String>(var x) = value;
     }
-    record Point(Integer x, Integer y) { }
 }

@@ -964,6 +964,7 @@ public class TypeAnnotations {
                     }
 
                 case VARIABLE:
+                case ENHANCED_VARIABLE:
                     VarSymbol v = ((JCVariableDecl) frame).sym;
                     if (v.getKind() != ElementKind.FIELD) {
                         appendTypeAnnotationsToOwner(v, v.getRawTypeAttributes());
@@ -1323,6 +1324,9 @@ public class TypeAnnotations {
             if (sigOnly) {
                 scan(tree.vartype);
             } else {
+                if (tree.isEnhancedDeclaration()) {
+                    scan(tree.pattern.nested);
+                }
                 scan(tree.init);
             }
 
